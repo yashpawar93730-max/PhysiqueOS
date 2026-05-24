@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "PhysiqueOS",
+    "slug": "physique-os",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "physiqueos",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#070B14"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "updates": {
+      "enabled": false
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.physiqueos.app",
+      "backgroundColor": "#070B14"
+    },
+    "android": {
+      "package": "com.physiqueos.app",
+      "backgroundColor": "#070B14",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "fdd5fda5-857a-4b96-9207-cedc6d98b58c"
+      }
+    }
+  }
+}
