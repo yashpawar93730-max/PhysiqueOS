@@ -1,8 +1,0 @@
-Put your downloaded Inter font files in this directory.
-Required files:
-- Inter-Regular.ttf
-- Inter-Medium.ttf
-- Inter-SemiBold.ttf
-- Inter-Bold.ttf
-- Inter-ExtraBold.ttf
-- Inter-Black.ttf
